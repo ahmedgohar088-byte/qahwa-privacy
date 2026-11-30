@@ -1,1 +1,1 @@
-# qahwa-prvacy
+# qahwa-privacy
